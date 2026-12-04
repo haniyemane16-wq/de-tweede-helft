@@ -3,7 +3,7 @@ const assert = require("node:assert");
 const handler = require("../api/tweede-helft.js");
 const { controleer, meldingHtml, onderwerp, teVeelAanvragen } = handler._intern;
 
-const goed = { naam: "Sanne de Vries", mail: "sanne@example.org", wat: ["Voetbalschoenen"], maat: "36", hoe: "Ik breng het zelf naar de club" };
+const goed = { naam: "Sanne de Vries", mail: "sanne@example.org", wat: ["Voetbalschoenen"], hoe: "Ik breng het zelf naar de club" };
 
 function nep(method, body, headers = {}) {
   const res = { statusCode: 0, headers: {}, body: "", setHeader(k, v) { this.headers[k] = v; }, end(b) { this.body = b; } };
@@ -29,7 +29,7 @@ test("regeleinden en lange tekst: geen vreemde onderwerpregel", () => {
 });
 
 test("meldingHtml: escapet wat de bezoeker invult", () => {
-  const c = controleer({ ...goed, naam: "<script>alert(1)</script>", maat: '"><img src=x>' });
+  const c = controleer({ ...goed, naam: "<script>alert(1)</script>" });
   const html = meldingHtml(c.a);
   assert.ok(!html.includes("<script>") && !html.includes("<img src=x>"));
   assert.ok(html.includes("&lt;script&gt;"));

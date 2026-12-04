@@ -132,7 +132,7 @@ footer a{color:#fff}
   <p class="kicker">Zo werkt het</p>
   <h2>In 3 stappen</h2>
   <ol class="stappen">
-   <li class="stap"><div class="nr">1</div><h3>Meld je aan</h3><p>Vul hieronder het formulier in. Vertel wat je hebt en welke maat het is.</p></li>
+   <li class="stap"><div class="nr">1</div><h3>Meld je aan</h3><p>Vul hieronder het formulier in. Vertel wat je hebt en hoe je het wilt aanleveren.</p></li>
    <li class="stap"><div class="nr">2</div><h3>Lever in</h3><p>Breng de spullen naar de club, of laat ze bij je ophalen. Jij kiest wat past.</p></li>
    <li class="stap"><div class="nr">3</div><h3>Naar de Sportspullenbank</h3><p>Wij brengen alles naar de Sportspullenbank Rotterdam. Die geeft het door aan kinderen.</p></li>
   </ol>
@@ -172,8 +172,6 @@ footer a{color:#fff}
     <label class="keuze"><input type="checkbox" name="wat" value="Voetbalschoenen"> Voetbalschoenen</label>
     <label class="keuze"><input type="checkbox" name="wat" value="Trainingskleding"> Trainingskleding</label>
    </fieldset>
-   <label for="maat">Welke maat?</label>
-   <input type="text" id="maat" name="maat" placeholder="Bijvoorbeeld schoenmaat 36 of kledingmaat 140">
    <fieldset>
     <legend>Hoe wil je het aanleveren?</legend>
     <label class="keuze"><input type="radio" name="hoe" value="Ik breng het zelf naar de club"> Ik breng het zelf naar de club</label>
@@ -255,7 +253,7 @@ var CONFIG = {
   $("formulier").addEventListener("submit", function(e){
     e.preventDefault();
     var f = e.target, fout = $("fout"), knop = f.querySelector("button[type=submit]");
-    var naam = f.naam.value.trim(), mail = f.mail.value.trim(), maat = f.maat.value.trim();
+    var naam = f.naam.value.trim(), mail = f.mail.value.trim();
     var wat = Array.prototype.map.call(f.querySelectorAll("input[name=wat]:checked"), function(x){return x.value});
     var hoe = f.querySelector("input[name=hoe]:checked");
     if (!naam) return fout.textContent = "Vul je naam in.";
@@ -268,7 +266,7 @@ var CONFIG = {
     fetch(CONFIG.api, {
       method: "POST",
       headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({naam: naam, mail: mail, wat: wat, maat: maat, hoe: hoe.value, website: f.website.value})
+      body: JSON.stringify({naam: naam, mail: mail, wat: wat, hoe: hoe.value, website: f.website.value})
     }).then(function(r){
       return r.json().catch(function(){return {}}).then(function(d){ return {ok: r.ok, d: d}; });
     }).then(function(x){

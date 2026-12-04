@@ -29,7 +29,6 @@ function controleer(invoer) {
   if (typeof invoer !== "object" || invoer === null) return { ok: false, fout: "Ongeldig verzoek." };
   const naam = tekst(invoer.naam, 100);
   const mail = tekst(invoer.mail, 150);
-  const maat = tekst(invoer.maat, 100);
   const hoe = tekst(invoer.hoe, 100);
   const wat = Array.isArray(invoer.wat)
     ? invoer.wat.map((x) => tekst(x, 50)).filter((x) => WAT_OPTIES.includes(x))
@@ -38,7 +37,7 @@ function controleer(invoer) {
   if (!MAIL_PATROON.test(mail)) return { ok: false, fout: "Vul een geldig e-mailadres in." };
   if (wat.length === 0) return { ok: false, fout: "Kies wat je hebt: schoenen, kleding of allebei." };
   if (!HOE_OPTIES.includes(hoe)) return { ok: false, fout: "Kies of je het brengt of laat ophalen." };
-  return { ok: true, a: { naam, mail, wat: [...new Set(wat)], maat, hoe } };
+  return { ok: true, a: { naam, mail, wat: [...new Set(wat)], hoe } };
 }
 
 function onderwerp(a) {
@@ -55,7 +54,6 @@ function meldingHtml(a) {
     ${rij("Naam", escapeHtml(a.naam))}
     ${rij("E-mail", `<a href="mailto:${escapeHtml(a.mail)}" style="color:#0077B6;">${escapeHtml(a.mail)}</a>`)}
     ${rij("Heeft", escapeHtml(a.wat.join(" en ")))}
-    ${rij("Maat", escapeHtml(a.maat || "niet ingevuld"))}
     ${rij("Aanleveren", escapeHtml(a.hoe))}
   </table>
   <p style="margin:20px 0 0 0;font-size:14px;color:#566179;">Antwoord op deze mail om met deze persoon af te spreken hoe en wanneer het wordt ingeleverd. Het antwoord gaat rechtstreeks naar ${escapeHtml(a.mail)}.</p>
