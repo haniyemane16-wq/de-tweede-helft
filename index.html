@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22%230B1F5C%22/%3E%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2224%22%20fill=%22%23D4006C%22/%3E%3Ctext%20x=%2232%22%20y=%2244%22%20font-family=%22Arial%2CHelvetica%2Csans-serif%22%20font-size=%2234%22%20font-weight=%22700%22%20text-anchor=%22middle%22%20fill=%22%23fff%22%3E2%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22%230B1F5C%22/%3E%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2224%22%20fill=%22%23D4006C%22/%3E%3Ctext%20x=%2232%22%20y=%2244%22%20font-family=%22Arial%2CHelvetica%2Csans-serif%22%20font-size=%2234%22%20font-weight=%22700%22%20text-anchor=%22middle%22%20fill=%22%23fff%22%3E2%3C/text%3E%3C/svg%3E">
+<meta name="robots" content="noindex, nofollow">
+<title>De Tweede Helft | Inzamelactie voetbalspullen</title>
+<meta name="description" content="Voetbalspullen die te klein zijn, verdienen een tweede helft. Lever gebruikte voetbalschoenen en trainingskleding in voor kinderen die anders niet kunnen voetballen.">
+<meta property="og:title" content="De Tweede Helft">
+<meta property="og:description" content="Voetbalspullen die te klein zijn, verdienen een tweede helft. Een inzamelactie voor de Sportspullenbank Rotterdam.">
+<meta property="og:type" content="website">
+<style>
+:root{--navy:#0B1F5C;--roze:#D4006C;--blauw:#0077B6;--groen:#007A3D;--tekst:#1b2433;--zacht:#f3f6fb;--lijn:#dde4ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--tekst);line-height:1.6;font-size:17px;background:#fff}
+a{color:var(--blauw)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em;color:var(--navy)}
+h2{font-size:clamp(26px,5vw,36px)}
+p{margin:0 0 1em}
+.btn{display:inline-block;background:var(--roze);color:#fff;font-weight:700;text-decoration:none;padding:15px 28px;border-radius:999px;border:0;font-size:17px;font-family:inherit;cursor:pointer}
+.btn:hover{background:#b3005a}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--blauw);outline-offset:2px}
+.btn.licht{background:#fff;color:var(--navy)}
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:28px 0 72px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;bottom:-90px;width:300px;height:300px;border-radius:50%;background:var(--roze);opacity:.9}
+.hero::before{content:"";position:absolute;right:130px;bottom:-60px;width:140px;height:140px;border-radius:50%;background:var(--blauw);opacity:.9}
+.hero .wrap{position:relative;z-index:1}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:56px;gap:12px}
+.merk{font-weight:700;letter-spacing:.02em;font-size:18px}
+.top a{color:#fff;font-weight:700;text-decoration:none;border-bottom:2px solid var(--roze)}
+.hero h1{color:#fff;font-size:clamp(40px,9vw,72px);margin-bottom:.25em}
+.hero .slag{font-size:clamp(19px,3.4vw,26px);max-width:620px;margin-bottom:.4em}
+.hero .klein{color:#cfd9f0;font-size:15px;margin-bottom:28px}
+.hero .acties{display:flex;gap:12px;flex-wrap:wrap}
+/* secties */
+section{padding:64px 0}
+.zacht{background:var(--zacht)}
+.kicker{color:var(--roze);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin-bottom:8px}
+.duo{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+.cijfers{display:grid;gap:14px}
+.cijfer{border-radius:14px;padding:20px 22px;color:#fff}
+.cijfer b{display:block;font-size:40px;line-height:1.1}
+.cijfer.a{background:var(--navy)}.cijfer.b{background:var(--blauw)}
+.cijfer span{font-size:15px}
+.bron{font-size:13px;color:#566179;margin-top:8px}
+.bron a{color:#566179}
+/* stappen */
+.stappen{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px;padding:0;list-style:none}
+.stap{background:#fff;border:1px solid var(--lijn);border-radius:16px;padding:24px}
+.nr{width:44px;height:44px;border-radius:50%;background:var(--groen);color:#fff;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.stap h3{font-size:20px}
+/* teller */
+.teller{background:#fff;border:2px solid var(--navy);border-radius:18px;padding:28px;max-width:640px}
+.getal{font-size:56px;font-weight:700;color:var(--navy);line-height:1}
+.getal small{font-size:22px;color:#566179;font-weight:400}
+.balk{height:18px;border-radius:999px;background:var(--lijn);overflow:hidden;margin:16px 0 10px}
+.balk i{display:block;height:100%;background:var(--groen);border-radius:999px;width:0;transition:width .6s}
+/* formulier */
+form{background:#fff;border:1px solid var(--lijn);border-radius:18px;padding:28px;max-width:640px}
+label,legend{display:block;font-weight:700;margin-bottom:6px;color:var(--navy);font-size:16px}
+fieldset{border:0;padding:0;margin:0 0 18px}
+input[type=text],input[type=email],textarea{width:100%;font:inherit;padding:13px 14px;border:2px solid #b9c4d8;border-radius:10px;margin-bottom:18px;color:var(--tekst)}
+.keuze{display:flex;align-items:center;gap:10px;font-weight:400;color:var(--tekst);margin-bottom:8px;font-size:17px}
+.keuze input{width:22px;height:22px;accent-color:var(--navy);margin:0}
+.hint{font-size:14px;color:#566179;margin:-10px 0 18px}
+.gelukt{background:#e8f6ee;border:2px solid var(--groen);border-radius:18px;padding:24px 28px;max-width:640px}
+.gelukt h3{color:var(--groen);margin-bottom:8px}
+.fout{color:#b00020;font-weight:700;margin:0 0 14px;min-height:1.2em}
+.melding{background:#fff6d6;border:1px solid #e3c34d;padding:12px 14px;border-radius:10px;font-size:14px;margin-bottom:16px;color:#5b4a00}
+/* wij */
+.wij{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.pers{border-left:6px solid var(--roze);background:#fff;padding:18px 20px;border-radius:0 12px 12px 0}
+details{background:#fff;border:1px solid var(--lijn);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:700;color:var(--navy);cursor:pointer}
+details p{margin:10px 0 0}
+footer{background:var(--navy);color:#cfd9f0;padding:36px 0;font-size:15px}
+footer a{color:#fff}
+@media (max-width:760px){
+ body{font-size:16.5px}
+ .duo,.stappen,.wij{grid-template-columns:1fr}
+ section{padding:48px 0}
+ .hero{padding-bottom:64px}
+ .top{margin-bottom:40px}
+ .hero::after{width:220px;height:220px;right:-80px;bottom:-80px}
+ .hero::before{right:90px;width:100px;height:100px}
+ form,.teller{padding:22px}
+ .btn{width:100%;text-align:center}
+ .hero .acties .btn{width:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="top"><div class="merk">De Tweede Helft</div><a href="#meedoen">Doe mee</a></div>
+  <h1>De Tweede Helft</h1>
+  <p class="slag">Voetbalspullen die te klein zijn, verdienen een tweede helft.</p>
+  <p class="klein">Een inzamelactie voor de Sportspullenbank Rotterdam</p>
+  <div class="acties">
+   <a class="btn" href="#meedoen">Meld je spullen aan</a>
+   <a class="btn licht" href="#actie">Lees het verhaal</a>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="actie">
+ <div class="wrap duo">
+  <div>
+   <p class="kicker">De actie</p>
+   <h2>Je zoon of dochter is eruit gegroeid. Een ander kind kan er weer in.</h2>
+   <p>Wij zamelen gebruikte voetbalschoenen en trainingskleding in van kinderen die ze zijn ontgroeid, terwijl ze nog in goede staat zijn.</p>
+   <p>Alles gaat naar de Sportspullenbank Rotterdam. Zij geven het door aan kinderen en jongeren voor wie sportspullen niet vanzelfsprekend betaalbaar zijn.</p>
+   <p><strong>Zo hoeft er niets in de kast te blijven liggen, en krijgt een kind een kans om te voetballen.</strong></p>
+  </div>
+  <div class="cijfers" aria-label="Cijfers">
+   <div class="cijfer a"><b>86.000</b><span>kinderen groeien op in een gezin in armoede. Nog eens 235.000 kinderen wonen in een gezin dat er net boven zit.</span></div>
+   <div class="cijfer b"><b>100.000+</b><span>huishoudens met kinderen hebben hulp nodig om hun kind te laten sporten of aan cultuur mee te laten doen. Ruim 4 op de 10 krijgt die hulp niet.</span></div>
+   <p class="bron">Bronnen: <a href="https://www.cbs.nl/nl-nl/nieuws/2026/48/armoede-gelijk-gebleven-op-3-procent-van-de-bevolking" target="_blank" rel="noopener">CBS, armoede in 2025 (voorlopige cijfers)</a> en <a href="https://www.abnamro.com/nl/nieuws/100-000-huishoudens-met-kinderen-hebben-financiele-hulp-nodig-voor-sport" target="_blank" rel="noopener">onderzoek Ipsos I&amp;O voor ABN AMRO en het Jeugdfonds Sport &amp; Cultuur (september 2025)</a>. Kinderen uit gezinnen met een laag inkomen sporten volgens dat onderzoek twee keer zo weinig als andere kinderen.</p>
+  </div>
+ </div>
+</section>
+
+<section class="zacht" id="werking">
+ <div class="wrap">
+  <p class="kicker">Zo werkt het</p>
+  <h2>In 3 stappen</h2>
+  <ol class="stappen">
+   <li class="stap"><div class="nr">1</div><h3>Meld je aan</h3><p>Vul hieronder het formulier in. Vertel wat je hebt en welke maat het is.</p></li>
+   <li class="stap"><div class="nr">2</div><h3>Lever in</h3><p>Breng de spullen naar de club, of laat ze bij je ophalen. Jij kiest wat past.</p></li>
+   <li class="stap"><div class="nr">3</div><h3>Naar de Sportspullenbank</h3><p>Wij brengen alles naar de Sportspullenbank Rotterdam. Die geeft het door aan kinderen.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section id="teller">
+ <div class="wrap">
+  <p class="kicker">Tot nu toe</p>
+  <h2>Dit hebben we al</h2>
+  <div class="teller" role="group" aria-label="Teller ingeleverde items">
+   <div class="getal"><span id="aantal">0</span> <small>van <span id="doel">25</span> items</small></div>
+   <div class="balk" role="progressbar" aria-valuemin="0" aria-valuemax="25" aria-valuenow="0" id="balk"><i id="vulling"></i></div>
+   <p id="tellertekst" style="margin:0">Nog niets ingeleverd. Jij kunt de eerste zijn.</p>
+  </div>
+  <p id="duur" style="margin-top:20px">De actie duurt 4 weken.</p>
+ </div>
+</section>
+
+<section class="zacht" id="meedoen">
+ <div class="wrap">
+  <p class="kicker">Doe mee</p>
+  <h2>Meld je spullen aan</h2>
+  <p>Het kost een minuut. Wij ontvangen je aanmelding meteen en nemen daarna per e-mail contact met je op om het inleveren af te spreken.</p>
+  <div class="gelukt" id="gelukt" role="status" hidden>
+   <h3>Bedankt, je aanmelding is binnen!</h3>
+   <p>We nemen binnenkort per e-mail contact met je op om het inleveren af te spreken. Wil je nog iets aanvullen? Mail dan naar <a id="mailgelukt" href="#">het e-mailadres van de actie</a>.</p>
+  </div>
+  <form id="formulier" novalidate>
+   <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Laat dit veld leeg <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+   <label for="naam">Je naam</label>
+   <input type="text" id="naam" name="naam" autocomplete="name" required>
+   <label for="mail">Je e-mailadres</label>
+   <input type="email" id="mail" name="mail" autocomplete="email" required>
+   <fieldset>
+    <legend>Wat heb je?</legend>
+    <label class="keuze"><input type="checkbox" name="wat" value="Voetbalschoenen"> Voetbalschoenen</label>
+    <label class="keuze"><input type="checkbox" name="wat" value="Trainingskleding"> Trainingskleding</label>
+   </fieldset>
+   <label for="maat">Welke maat?</label>
+   <input type="text" id="maat" name="maat" placeholder="Bijvoorbeeld schoenmaat 36 of kledingmaat 140">
+   <fieldset>
+    <legend>Hoe wil je het aanleveren?</legend>
+    <label class="keuze"><input type="radio" name="hoe" value="Ik breng het zelf naar de club"> Ik breng het zelf naar de club</label>
+    <label class="keuze"><input type="radio" name="hoe" value="Jullie halen het bij mij op"> Jullie halen het bij mij op</label>
+   </fieldset>
+   <p class="hint">Je adres hoef je hier niet in te vullen. Als je kiest voor ophalen, spreken we dat per mail af.</p>
+   <label class="keuze" style="margin-bottom:18px"><input type="checkbox" id="privacy" required> Ik ga akkoord dat mijn gegevens worden gebruikt om de inlevering af te spreken.</label>
+   <p class="fout" id="fout" role="alert"></p>
+   <button class="btn" type="submit">Verstuur mijn aanmelding</button>
+  </form>
+ </div>
+</section>
+
+<section id="wij">
+ <div class="wrap">
+  <p class="kicker">Wie wij zijn</p>
+  <h2>Twee studenten, één actie</h2>
+  <p>Wij zijn Hanibal Yemane en Tim Kouws, studenten aan de HAN in Nijmegen. De inzamelactie is onze opdracht voor de opleiding.</p>
+  <div class="wij">
+   <div class="pers"><strong>Hanibal Yemane</strong><br>Student HAN Nijmegen</div>
+   <div class="pers"><strong>Tim Kouws</strong><br>Student HAN Nijmegen</div>
+  </div>
+ </div>
+</section>
+
+<section class="zacht" id="vragen">
+ <div class="wrap">
+  <p class="kicker">Veelgestelde vragen</p>
+  <h2>Nog een vraag?</h2>
+  <details><summary>Waar lever ik de spullen in?</summary><p>Wij hebben zelf geen vaste locatie. Je kunt de spullen naar de club brengen, en wij halen ze daar op. Of wij komen ze bij jou thuis ophalen. Jij bepaalt wat je het fijnst vindt.</p></details>
+  <details><summary>Welke spullen nemen jullie aan?</summary><p>Gebruikte voetbalschoenen en trainingskleding die nog in goede staat zijn.</p></details>
+  <details><summary>Hoe kan ik jullie bereiken?</summary><p>Alleen per e-mail, via <a id="mailvraag" href="#">het e-mailadres van de actie</a>.</p></details>
+  <details><summary>Wat gebeurt er met mijn gegevens?</summary><p>Je aanmelding komt per e-mail bij ons binnen, via een mailservice die de mail namens ons verstuurt. We slaan niets op een website of in een database op. We gebruiken je naam en e-mailadres alleen om de inlevering met je af te spreken en delen ze niet met anderen.</p></details>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p><strong>De Tweede Helft</strong>. Een inzamelactie voor de Sportspullenbank Rotterdam.</p>
+  <p>Een studentenproject van Hanibal Yemane en Tim Kouws, HAN Nijmegen. Contact: <a id="mailvoet" href="#">e-mail</a></p>
+ </div>
+</footer>
+
+<script>
+/* Instellingen: hier aanpassen. */
+var CONFIG = {
+  email: "h.yemane@student.han.nl",   // alleen voor de zichtbare contactlinks; de aanmeldingen gaan via de server (zie AANMELDING_NAAR in api/tweede-helft.js)
+  api: "/api/tweede-helft",           // de serverfunctie in api/tweede-helft.js (zelfde site, dus geen volledig adres nodig)
+  einddatum: "3 januari 2027",      // laatste dag: 3 januari 2027 om 23:59; leeg laten als de datum niet bekend is
+  ingeleverd: 0,      // aantal ingeleverde items, zelf bijwerken
+  doel: 25
+};
+
+(function(){
+  var geldig = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(CONFIG.email);
+  var $ = function(id){return document.getElementById(id)};
+
+  // teller
+  var n = Math.max(0, CONFIG.ingeleverd), d = CONFIG.doel;
+  $("aantal").textContent = n; $("doel").textContent = d;
+  var pct = Math.min(100, Math.round(n / d * 100));
+  $("vulling").style.width = pct + "%";
+  $("balk").setAttribute("aria-valuenow", n); $("balk").setAttribute("aria-valuemax", d);
+  $("tellertekst").textContent = n === 0 ? "Nog niets ingeleverd. Jij kunt de eerste zijn."
+    : n >= d ? "Het doel is gehaald. Dank je wel! Meer inleveren kan nog steeds."
+    : "Nog " + (d - n) + " items te gaan.";
+
+  // einddatum
+  if (CONFIG.einddatum) $("duur").textContent = "De actie duurt 4 weken, tot en met " + CONFIG.einddatum + ".";
+
+  // e-mailadres
+  ["mailvraag","mailvoet","mailgelukt"].forEach(function(id){
+    var a = $(id);
+    if (geldig){ a.href = "mailto:" + CONFIG.email; a.textContent = CONFIG.email; }
+  });
+
+  // formulier: stuurt de aanmelding naar de server, die de mail naar de organisatoren verzendt
+  $("formulier").addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = e.target, fout = $("fout"), knop = f.querySelector("button[type=submit]");
+    var naam = f.naam.value.trim(), mail = f.mail.value.trim(), maat = f.maat.value.trim();
+    var wat = Array.prototype.map.call(f.querySelectorAll("input[name=wat]:checked"), function(x){return x.value});
+    var hoe = f.querySelector("input[name=hoe]:checked");
+    if (!naam) return fout.textContent = "Vul je naam in.";
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) return fout.textContent = "Vul een geldig e-mailadres in.";
+    if (!wat.length) return fout.textContent = "Kies wat je hebt: schoenen, kleding of allebei.";
+    if (!hoe) return fout.textContent = "Kies of je het brengt of laat ophalen.";
+    if (!$("privacy").checked) return fout.textContent = "Ga akkoord met het gebruik van je gegevens om door te gaan.";
+    fout.textContent = "";
+    knop.disabled = true; knop.textContent = "Even geduld...";
+    fetch(CONFIG.api, {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({naam: naam, mail: mail, wat: wat, maat: maat, hoe: hoe.value, website: f.website.value})
+    }).then(function(r){
+      return r.json().catch(function(){return {}}).then(function(d){ return {ok: r.ok, d: d}; });
+    }).then(function(x){
+      if (x.ok) {
+        f.hidden = true; $("gelukt").hidden = false;
+        $("gelukt").scrollIntoView({behavior: "smooth", block: "center"});
+      } else {
+        fout.textContent = (x.d && x.d.error) || "Versturen is niet gelukt. Probeer het later opnieuw.";
+        knop.disabled = false; knop.textContent = "Verstuur mijn aanmelding";
+      }
+    }).catch(function(){
+      fout.textContent = "Versturen is niet gelukt. Controleer je verbinding en probeer het opnieuw.";
+      knop.disabled = false; knop.textContent = "Verstuur mijn aanmelding";
+    });
+  });
+})();
+</script>
+</body>
+</html>
