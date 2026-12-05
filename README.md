@@ -9,7 +9,7 @@ Landingspagina met aanmeldformulier voor de inzamelactie van Hanibal Yemane en T
 | Naam | Verplicht | Uitleg |
 | --- | --- | --- |
 | `RESEND_API_KEY` | ja | Resend-sleutel met alleen verzendrechten. Nooit in de code of in dit bestand zetten. |
-| `AANMELDING_NAAR` | nee | Waar de aanmeldingen heen gaan. Standaard het HAN-adres in `api/tweede-helft.js`. |
+| `AANMELDING_NAAR` | nee | Waar de aanmeldingen heen gaan. Standaard info@detweedehelft-actie.nl (stuurt door naar het HAN-adres, ingesteld bij mijn.host). |
 | `MAIL_VAN` | nee | Afzender, bijvoorbeeld `De Tweede Helft <info@detweedehelft-actie.nl>` (dat domein moet dan in Resend geverifieerd zijn). |
 
 ## Tests

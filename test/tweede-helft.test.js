@@ -65,7 +65,7 @@ test("handler: goede aanmelding gaat met de juiste gegevens naar Resend (nageboo
     assert.equal(n.res.statusCode, 200);
     assert.equal(aanroep.url, "https://api.resend.com/emails");
     const b = JSON.parse(aanroep.opt.body);
-    assert.equal(b.to, "h.yemane@student.han.nl");
+    assert.equal(b.to, "info@detweedehelft-actie.nl");
     assert.equal(b.reply_to, "sanne@example.org");
     assert.match(b.subject, /Sanne de Vries/);
     assert.equal(aanroep.opt.headers.Authorization, "Bearer re_nep_sleutel");

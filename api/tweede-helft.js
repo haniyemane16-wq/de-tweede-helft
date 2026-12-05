@@ -7,7 +7,7 @@
 //   AANMELDING_NAAR    optioneel, standaard het HAN-adres hieronder
 //   MAIL_VAN           optioneel, standaard "De Tweede Helft <hanibal@lifegix.nl>"
 
-const STANDAARD_NAAR = "h.yemane@student.han.nl";
+const STANDAARD_NAAR = "info@detweedehelft-actie.nl";
 const STANDAARD_VAN = "De Tweede Helft <hanibal@lifegix.nl>";
 
 const WAT_OPTIES = ["Voetbalschoenen", "Trainingskleding"];
