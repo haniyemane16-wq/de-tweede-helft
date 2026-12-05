@@ -4,11 +4,11 @@
 //
 // Instellingen (Vercel > Settings > Environment Variables):
 //   RESEND_API_KEY     verplicht, een sleutel die alleen mails mag versturen
-//   AANMELDING_NAAR    optioneel, standaard het HAN-adres hieronder
-//   MAIL_VAN           optioneel, standaard "De Tweede Helft <hanibal@lifegix.nl>"
+//   AANMELDING_NAAR    optioneel, standaard info@detweedehelft-actie.nl
+//   MAIL_VAN           optioneel, standaard "De Tweede Helft <info@detweedehelft-actie.nl>"
 
 const STANDAARD_NAAR = "info@detweedehelft-actie.nl";
-const STANDAARD_VAN = "De Tweede Helft <hanibal@lifegix.nl>";
+const STANDAARD_VAN = "De Tweede Helft <info@detweedehelft-actie.nl>";
 
 const WAT_OPTIES = ["Voetbalschoenen", "Trainingskleding"];
 const HOE_OPTIES = ["Ik breng het zelf naar de club", "Jullie halen het bij mij op"];
